@@ -4,8 +4,7 @@ I'm Gary, a fourth-year Software Engineering student at McMaster University. I r
 
 ### What I'm working on
 - **[Lake](https://github.com/capstoneCEGJM/Lake)**: capstone project, distributed LLM inference across local devices
-- **[MES website](https://macengsociety.ca)**: technical manager for the Hatch room booking system (~600 bookings/month)
-- working through the **[Crafting Interpreters book](https://craftinginterpreters.com/)** book
+- **[MES website](https://macengsociety.ca)**: technical manager for the Hatch room booking system
 
 ### Tech
 [![Skills](https://skillicons.dev/icons?i=ts,react,java,go,py,postgres)](https://skillicons.dev)
